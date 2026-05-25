@@ -1,0 +1,24 @@
+Aleph
+Copyright 2026 Aleph Contributors
+
+This product includes software developed at TauricResearch
+(https://github.com/TauricResearch/TradingAgents).
+
+------------------------------------------------------------------------
+This software is licensed under the Apache License, Version 2.0. See the
+LICENSE file in the project root for full text.
+
+The Aleph distribution is a downstream derivative of TradingAgents and
+inherits the Apache 2.0 license. Source attribution and license notices
+of the upstream project are preserved per Section 4(d) of that license.
+
+Upstream contributors (see upstream git history for full list):
+  TauricResearch and the TradingAgents community.
+
+Aleph-specific additions:
+  - aleph/             — Web UI and frontend assets
+  - aleph_backend/     — FastAPI backend wrapping the TradingAgents graph
+  - cli/ patches       — CLI extensions for Aleph integration
+  - PPIO / Kimi run scripts and validation harness
+
+For a list of changes Aleph makes on top of upstream, see CHANGELOG.md.

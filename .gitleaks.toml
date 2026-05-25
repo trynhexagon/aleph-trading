@@ -1,0 +1,15 @@
+# Gitleaks config for Aleph
+# Reduce noise on .env.example placeholders while keeping real-key patterns hot.
+
+[allowlist]
+description = "Allowlist example/placeholder files"
+paths = [
+  '''\.env\.example$''',
+  '''\.env\.enterprise\.example$''',
+  '''README\.md$''',
+  '''CHANGELOG\.md$''',
+  '''docs/.*''',
+]
+
+# Inherit the default rules from gitleaks; we don't override patterns here.
+# Add custom rules below as needed.
